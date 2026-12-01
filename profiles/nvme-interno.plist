@@ -86,6 +86,14 @@
 				<key>Path</key>
 				<string>SSDT-BRKD.aml</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>S0ixStandby Deep Idle</string>
+				<key>Enabled</key>
+				<true/>
+				<key>Path</key>
+				<string>SSDT-DEEPIDLE.aml</string>
+			</dict>
 		</array>
 		<key>Delete</key>
 		<array/>
@@ -877,6 +885,24 @@
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/BrightnessKeys</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>S0ixStandby.kext</string>
+				<key>Comment</key>
+				<string>S0ixStandby Deep Idle</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/S0ixStandby</string>
 				<key>MaxKernel</key>
 				<string></string>
 				<key>MinKernel</key>
