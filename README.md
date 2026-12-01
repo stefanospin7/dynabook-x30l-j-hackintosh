@@ -18,7 +18,7 @@ OpenCore configuration for the Portégé X30L-J **PCR10E-208** with a **Core i5-
 | MicroSD | Realtek RTS522A using RealtekCardReader 0.9.8. |
 | USB and webcam | Two ports negotiated 10 Gbit/s with the same USB enclosure. The webcam worked in normal use. |
 
-**Known issues.** The AccuPoint and the physical buttons above the trackpad remain inactive. Testing VoodooRMI 1.4.3 also broke pointer movement. Restoring VoodooI2CHID brought it back. After prolonged sleep, macOS sometimes responds while the internal panel and HDMI both stay black. Some HDMI displays need a compatibility mode.
+**Known issues.** VoodooI2CHID alone leaves the AccuPoint and physical buttons inactive. A separate [experimental AccuPoint helper](tools/accupoint/README.md) is available. Testing VoodooRMI 1.4.3 also broke pointer movement. Restoring VoodooI2CHID brought it back. After prolonged sleep, macOS sometimes responds while the internal panel and HDMI both stay black. Some HDMI displays need a compatibility mode.
 
 ## Choose a profile
 
